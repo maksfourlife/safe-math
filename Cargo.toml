@@ -1,0 +1,12 @@
+[workspace]
+resolver = "3"
+members = ["macros"]
+
+[package]
+name = "safe-math"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+num-traits = "0.2.19"
+safe-math-macros = { version = "0.1.0", path = "macros" }
